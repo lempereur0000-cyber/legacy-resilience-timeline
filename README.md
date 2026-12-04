@@ -75,6 +75,6 @@ npm run build  # copy the static game to dist/
 
 To add a setting, add a sourced JSON record under `research/settings/` and run `node scripts/compile-settings.js`. To add an event, follow the three-choice template convention in `js/events.js`; use the engine’s stat vocabulary: `resilience`, `health`, `relationships`, `education`, `safety`, `resources`, and `community`. The engine reserves `foundation`, `setback`, `ecosystem`, `weather`, `food`, and `reflection` as required event IDs.
 
-## GitHub Pages
+## Play online
 
-No backend or build is needed for static hosting. In the repository, open **Settings → Pages**, select branch **`main`** and folder **`/(root)`**, then save. Pages availability for a private repository depends on the GitHub plan. If your plan requires a public repository, you must choose to change its visibility yourself; that change is not automatic. This README does not imply that Pages is already published or live.
+Once the first GitHub Actions deployment completes, the game will be available at [https://lempereur0000-cyber.github.io/legacy-resilience-timeline/](https://lempereur0000-cyber.github.io/legacy-resilience-timeline/). Every push to `main` runs `.github/workflows/pages.yml`, builds the static site into `dist/`, and deploys it to GitHub Pages. The game needs no backend or runtime services.
