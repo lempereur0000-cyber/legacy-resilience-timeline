@@ -1,0 +1,43 @@
+{
+  "id": "kolkata",
+  "label": "Calcutta, British India",
+  "era": "Interwar world",
+  "year": 1930,
+  "country": "India",
+  "region": "Asia",
+  "context": "By 1930, Calcutta was an established colonial city on the Hugli River, grown from a trading post into a major urban center in Bengal. Its early growth drew Indian merchants to the riverside settlement, while the East India Company’s commercial presence helped shape the city. The setting reflects a busy, diverse port-city environment, without suggesting one uniform life for its residents.",
+  "source": {
+    "title": "History of Kolkata",
+    "url": "https://www.britannica.com/place/Kolkata/History"
+  },
+  "occupations": [
+    "Market stallkeeper",
+    "River-port cargo worker",
+    "School tutor",
+    "Clerk or bookkeeper"
+  ],
+  "givenNames": [
+    "Anima",
+    "Kamala",
+    "Nirmal",
+    "Haran",
+    "Amina",
+    "Salim",
+    "Leela",
+    "Suresh"
+  ],
+  "familyNames": [
+    "Sen",
+    "Das",
+    "Ghosh",
+    "Ali"
+  ],
+  "place": "A lively riverside market lane with small stalls, handcarts, and nearby homes, where people and goods pass between the streets and the river.",
+  "learningPlace": "A neighborhood schoolroom with shared benches, slates, and a small lending shelf.",
+  "supportPlace": "A shared courtyard where neighbors gather, exchange news, and help one another.",
+  "hazard": "Seasonal monsoon downpours can flood low-lying lanes and disrupt travel.",
+  "food": "Rice with lentils, a nourishing and locally plausible staple meal.",
+  "nature": "The Hugli River's tidal banks and freshwater estuary ecosystem.",
+  "theme": "modern",
+  "accent": "#8A6F4E"
+}

@@ -1,0 +1,10 @@
+# Legacy deliverables
+
+- [x] Random lives across different eras and countries, not only three selected stories: twelve sourced settings, plausible generated name/occupation/background/strengths and weaknesses, plus custom character creation. Verified world generation and custom fields in Node tests.
+- [x] Eight varied major events sampled per run from a wider deck, historical context before choices, clearly fictional scenes, three meaningful trade-offs, immediate and long-term consequences and an updated profile. Eighteen templates; all required tokens resolve in all twelve worlds.
+- [x] Dynamic resilience, health, relationships, education, safety, resources, community and legacy; preparation mitigates shocks and recovery uses support, rest, learning, adaptation and cooperation. Preparation, recovery and delayed effects are tested.
+- [x] Mission coverage includes personal loss/stress, inequality, extreme weather, damaged ecosystems, accessible nutritious food and community recovery; no implication that suffering is a personal failure.
+- [x] Visual lifetime timeline, era-sensitive art palette, illustrated landing page, character profile, journal and contextual source panel. One person's lifetime remains plausible; different historical periods occur in separate lives. Arriving delayed effects remain in the visible and exported journal.
+- [x] Multiple explained legacy endings; finish, retire, and death possible; a short life does not mean failure. Guarded local save/resume, keyboard and mobile access. Regression tests verify normal-action death and a supported recovery path, plus retirement and save validation.
+- [x] HTML, JavaScript, CSS and README delivered with runnable dependency-free source, sources, extension instructions and GitHub Pages instructions. Seventeen Node tests pass, static build succeeds, Preview and route manifest return HTTP 200, bundled illustration returns HTTP 200.
+- [ ] Save checkpoint and transfer to a private GitHub repository with owner confirmation.

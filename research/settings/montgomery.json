@@ -1,0 +1,43 @@
+{
+  "id": "montgomery",
+  "label": "Montgomery, Alabama, United States",
+  "era": "Civil Rights era",
+  "year": 1955,
+  "country": "United States",
+  "region": "North America",
+  "context": "In 1955, Montgomery was part of an Alabama society shaped by entrenched racial segregation. Black Alabamians had a long history of seeking civil rights, education, political power, and fair working and living conditions. Across the state, Black protest in the 1950s became more organized and directly challenged segregation, though daily experiences and opportunities varied widely.",
+  "source": {
+    "title": "Modern Civil Rights Movement in Alabama - Encyclopedia of Alabama",
+    "url": "https://encyclopediaofalabama.org/article/modern-civil-rights-movement-in-alabama/"
+  },
+  "occupations": [
+    "Teacher",
+    "Mechanic",
+    "Seamstress or tailor",
+    "Shopkeeper"
+  ],
+  "givenNames": [
+    "James",
+    "Robert",
+    "William",
+    "John",
+    "Mary",
+    "Sarah",
+    "Dorothy",
+    "Louise"
+  ],
+  "familyNames": [
+    "Johnson",
+    "Williams",
+    "Carter",
+    "Davis"
+  ],
+  "place": "A residential neighborhood with modest homes, shaded porches, and a small everyday market among local shops.",
+  "learningPlace": "A neighborhood school classroom",
+  "supportPlace": "A community hall for neighborhood gatherings",
+  "hazard": "Hot, humid summer weather",
+  "food": "Sweet potatoes",
+  "nature": "Hardwood bottomland along the Alabama River",
+  "theme": "modern",
+  "accent": "#8A7658"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "timbuktu",
+  "label": "Timbuktu, Mali Empire",
+  "era": "Medieval world",
+  "year": 1400,
+  "country": "Mali (modern-day)",
+  "region": "Africa",
+  "context": "Around 1400, Timbuktu was a settlement on the southern edge of the Sahara, about 13 km north of the Niger River. Incorporated into the Mali Empire in the late 13th or early 14th century, it had grown into a trading post on trans-Saharan routes and a center of Islamic culture, with gold and salt among the goods traded.",
+  "source": {
+    "title": "Timbuktu | History, Map, Population, & Facts",
+    "url": "https://www.britannica.com/place/Timbuktu-Mali"
+  },
+  "occupations": [
+    "market trader",
+    "potter",
+    "dyer",
+    "manuscript copyist"
+  ],
+  "givenNames": [
+    "Awa",
+    "Fatima",
+    "Kadi",
+    "Mariama",
+    "Ahmad",
+    "Boubacar",
+    "Musa",
+    "Sidi"
+  ],
+  "familyNames": [
+    "Cissé",
+    "Diarra",
+    "Konaté",
+    "Traoré"
+  ],
+  "place": "A neighborhood of compact earthen homes and shaded stalls along busy market lanes.",
+  "learningPlace": "A mosque school or scholar's courtyard where learners study recitation, writing, and texts.",
+  "supportPlace": "A shared courtyard where neighbors gather, talk, and offer practical help.",
+  "hazard": "Seasonal heat and dry, dust-laden winds.",
+  "food": "Millet porridge",
+  "nature": "Sahelian thorn scrub",
+  "theme": "medieval",
+  "accent": "#8A6A4F"
+}

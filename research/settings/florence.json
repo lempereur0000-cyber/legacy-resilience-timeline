@@ -1,0 +1,43 @@
+{
+  "id": "florence",
+  "label": "Florence, Italy",
+  "era": "Renaissance",
+  "year": 1505,
+  "country": "Italy",
+  "region": "Europe",
+  "context": "By 1505, Florence was a major Tuscan city shaped by commerce, banking, and artistic and intellectual patronage. Wealthy merchants and bankers had long influenced civic life and supported the cultural flowering now called the Renaissance. Since the Medici were expelled in 1494, Florence had been a republic, though wider Italian power struggles constrained its political autonomy.",
+  "source": {
+    "title": "Florence: History",
+    "url": "https://www.britannica.com/place/Florence/History"
+  },
+  "occupations": [
+    "cloth worker",
+    "market seller",
+    "dyer",
+    "book copyist"
+  ],
+  "givenNames": [
+    "Luca",
+    "Matteo",
+    "Giovanni",
+    "Piero",
+    "Caterina",
+    "Lucia",
+    "Maddalena",
+    "Alessandra"
+  ],
+  "familyNames": [
+    "Rossi",
+    "Bardi",
+    "Strozzi",
+    "Ricci"
+  ],
+  "place": "A lively neighborhood lane lined with small workshops and market stalls, where residents trade cloth, food, and everyday goods.",
+  "learningPlace": "A household workshop where learners practice reading, arithmetic, and a craft with a knowledgeable family member or tutor.",
+  "supportPlace": "A parish courtyard where neighbors gather to talk, share practical help, and exchange news.",
+  "hazard": "Seasonal high water from the Arno can flood low-lying streets and disrupt travel and trade.",
+  "food": "Tuscan beans",
+  "nature": "Olive groves on the surrounding hills",
+  "theme": "renaissance",
+  "accent": "#8A6F52"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "saopaulo",
+  "label": "São Paulo, Brazil",
+  "era": "Contemporary world",
+  "year": 2020,
+  "country": "Brazil",
+  "region": "South America",
+  "context": "Founded in 1554 on Brazil’s southeastern plateau, São Paulo grew slowly for centuries. Coffee production in the late nineteenth century brought economic expansion and migration from abroad and within Brazil. Early twentieth-century industrialization accelerated its growth. By 2020, it was a large, diverse metropolis and a major center of industry, finance, commerce, and transport.",
+  "source": {
+    "title": "São Paulo | History, Population, Pronunciation, & Facts",
+    "url": "https://www.britannica.com/place/Sao-Paulo-Brazil"
+  },
+  "occupations": [
+    "Market vendor",
+    "Teacher",
+    "Tailor",
+    "Bus mechanic"
+  ],
+  "givenNames": [
+    "Ana",
+    "Beatriz",
+    "Camila",
+    "Maria",
+    "João",
+    "Lucas",
+    "Mateus",
+    "Rafael"
+  ],
+  "familyNames": [
+    "Silva",
+    "Santos",
+    "Oliveira",
+    "Souza"
+  ],
+  "place": "A lively neighborhood street with produce stalls, small shops, apartment buildings, and pedestrians going about daily errands.",
+  "learningPlace": "A neighborhood public school with classrooms and a shared courtyard.",
+  "supportPlace": "A local community association hall where neighbors gather for conversation and mutual aid.",
+  "hazard": "Heavy seasonal rain can cause street flooding and make travel difficult.",
+  "food": "Well-cooked beans, a nutritious and familiar staple in Brazilian meals.",
+  "nature": "Native Atlantic Forest plants and birds in urban green spaces.",
+  "theme": "modern",
+  "accent": "#8A6F52"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "paris",
+  "label": "Paris, France",
+  "era": "Enlightenment",
+  "year": 1785,
+  "country": "France",
+  "region": "Europe",
+  "context": "Paris in 1785 was part of a French setting shaped by the late-eighteenth-century Enlightenment, a European intellectual movement with strong emphasis on France. Its advocates celebrated reason as a way to understand the world and improve human life, while subjecting received ideas to examination. Knowledge, freedom, and happiness were among its stated aims.",
+  "source": {
+    "title": "Enlightenment | Definition, Summary, Ideas, Meaning, History, Philosophers, & Facts",
+    "url": "https://www.britannica.com/event/Enlightenment-European-history"
+  },
+  "occupations": [
+    "Market seller",
+    "Seamstress or tailor",
+    "Baker",
+    "Printer's assistant"
+  ],
+  "givenNames": [
+    "Marie",
+    "Anne",
+    "Jeanne",
+    "Louise",
+    "Jean",
+    "Pierre",
+    "Jacques",
+    "Louis"
+  ],
+  "familyNames": [
+    "Martin",
+    "Bernard",
+    "Lefèvre",
+    "Moreau"
+  ],
+  "place": "A busy neighborhood market street with stalls, workshops, and nearby homes.",
+  "learningPlace": "A small lesson room where a tutor teaches reading and arithmetic.",
+  "supportPlace": "A neighborhood gathering room where residents share news and practical help.",
+  "hazard": "Smoke and soot from household hearths and workshops.",
+  "food": "Lentils",
+  "nature": "Willow trees along the Seine riverbanks",
+  "theme": "modern",
+  "accent": "#8A6F52"
+}

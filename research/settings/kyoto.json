@@ -1,0 +1,43 @@
+{
+  "id": "kyoto",
+  "label": "Kyoto, Japan",
+  "era": "Heian period",
+  "year": 1000,
+  "country": "Japan",
+  "region": "Asia",
+  "context": "In 1000, Heian-kyō (present-day Kyoto) was Japan’s imperial capital, moved there from Nara in 794. Heian court life was shaped by aristocratic culture and a pursuit of aesthetic refinement, encouraging developments in art and literature. Across the era, political and economic power increasingly extended beyond the emperor and central state to aristocratic families and Buddhist institutions.",
+  "source": {
+    "title": "Heian period",
+    "url": "https://www.britannica.com/event/Heian-period"
+  },
+  "occupations": [
+    "rice grower",
+    "weaver or dyer",
+    "potter",
+    "market seller"
+  ],
+  "givenNames": [
+    "Aki",
+    "Haru",
+    "Kiyo",
+    "Nao",
+    "Fumi",
+    "Sada",
+    "Tada",
+    "Yori"
+  ],
+  "familyNames": [
+    "Abe",
+    "Ono",
+    "Kiyohara",
+    "Tachibana"
+  ],
+  "place": "A fictional neighborhood market lane with timber-fronted workshops, household gardens, and stalls near the capital's avenues.",
+  "learningPlace": "A household learning room for brush practice, reading, and recitation.",
+  "supportPlace": "A shared courtyard where neighbors gather for conversation, food, and practical help.",
+  "hazard": "Seasonal flooding after heavy rains.",
+  "food": "Rice.",
+  "nature": "Woodland on the hills around the Kyoto basin.",
+  "theme": "ancient",
+  "accent": "#8A7054"
+}

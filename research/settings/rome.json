@@ -1,0 +1,43 @@
+{
+  "id": "rome",
+  "label": "Rome, Roman Empire",
+  "era": "Classical world",
+  "year": 120,
+  "country": "Italy",
+  "region": "Europe",
+  "context": "In AD 120, Rome was the center of an empire established in 27 BCE after the Roman Republic ended. The city remained the heart of an imperial state. Daily life within the capital varied with people’s circumstances and work, rather than following one uniform experience.",
+  "source": {
+    "title": "Roman Empire",
+    "url": "https://www.britannica.com/place/Roman-Empire"
+  },
+  "occupations": [
+    "Baker",
+    "Potter",
+    "Market trader",
+    "Textile worker"
+  ],
+  "givenNames": [
+    "Marcus",
+    "Julia",
+    "Lucius",
+    "Livia",
+    "Gaius",
+    "Claudia",
+    "Titus",
+    "Flavia"
+  ],
+  "familyNames": [
+    "Aurelius",
+    "Julius",
+    "Cornelius",
+    "Flavius"
+  ],
+  "place": "A busy residential neighborhood with small workshops and a local market among ordinary streets, without a named landmark.",
+  "learningPlace": "A modest room where a local teacher offers instruction to a small group.",
+  "supportPlace": "A shared courtyard where neighbors can gather and talk.",
+  "hazard": "Summer heat and limited shade can make outdoor work tiring.",
+  "food": "Lentils",
+  "nature": "Olive groves in the surrounding Mediterranean landscape",
+  "theme": "ancient",
+  "accent": "#8B6F47"
+}

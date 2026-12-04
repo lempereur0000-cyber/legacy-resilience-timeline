@@ -1,0 +1,43 @@
+{
+  "id": "manchester",
+  "label": "Manchester, England",
+  "era": "Industrial Revolution",
+  "year": 1840,
+  "country": "England",
+  "region": "Europe",
+  "context": "By 1840, Manchester had expanded rapidly around its cotton industry. Powered machinery and multistorey mills produced cloth for distant markets, linking the town to global manufacturing and trade. Industrial growth brought crowded streets and polluted air, while work and wealth were sharply unequal; cotton production also depended on enslaved labor on plantations overseas.",
+  "source": {
+    "title": "The world's first industrial city",
+    "url": "https://www.scienceandindustrymuseum.org.uk/objects-and-stories/worlds-first-industrial-city"
+  },
+  "occupations": [
+    "textile mill worker",
+    "market seller",
+    "seamstress or tailor",
+    "carter"
+  ],
+  "givenNames": [
+    "Mary",
+    "Elizabeth",
+    "Sarah",
+    "Anne",
+    "John",
+    "William",
+    "Thomas",
+    "George"
+  ],
+  "familyNames": [
+    "Smith",
+    "Taylor",
+    "Wilson",
+    "Brown"
+  ],
+  "place": "A busy working neighborhood of small shops, market lanes, homes, and nearby cotton mills.",
+  "learningPlace": "A local charity school or small reading room.",
+  "supportPlace": "A neighborhood mutual-aid society meeting room.",
+  "hazard": "Coal smoke and industrial pollution can make the air difficult to breathe.",
+  "food": "Oat porridge, a filling and nourishing meal made from oats.",
+  "nature": "Willows and water plants along the River Irwell.",
+  "theme": "industrial",
+  "accent": "#8B6F47"
+}

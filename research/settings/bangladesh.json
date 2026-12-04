@@ -1,0 +1,43 @@
+{
+  "id": "bangladesh",
+  "label": "Coastal Bangladesh",
+  "era": "Contemporary world",
+  "year": 2020,
+  "country": "Bangladesh",
+  "region": "Asia",
+  "context": "By 2020, Bangladesh was an independent South Asian country in the delta of the Padma and Jamuna rivers, with a coast on the Bay of Bengal. Its history includes centuries of rule by different kingdoms and empires, British colonial rule, and its emergence as an independent state in 1971. Agriculture, including rice cultivation, remained important alongside textile manufacturing.",
+  "source": {
+    "title": "Bangladesh",
+    "url": "https://www.britannica.com/place/Bangladesh"
+  },
+  "occupations": [
+    "small-shop owner",
+    "fisher",
+    "boat repairer",
+    "schoolteacher"
+  ],
+  "givenNames": [
+    "Amina",
+    "Farida",
+    "Shila",
+    "Nila",
+    "Rafiq",
+    "Hasan",
+    "Arif",
+    "Karim"
+  ],
+  "familyNames": [
+    "Rahman",
+    "Ahmed",
+    "Das",
+    "Sarker"
+  ],
+  "place": "A low-lying coastal neighborhood of homes and small shops beside a tidal canal, with a lively local market.",
+  "learningPlace": "A local primary school with a shared classroom for community lessons.",
+  "supportPlace": "A shared community hall where neighbors gather and exchange practical help.",
+  "hazard": "Cyclone-driven storm surges and coastal flooding.",
+  "food": "Rice, a locally important staple crop.",
+  "nature": "Mangrove forest threaded with tidal creeks.",
+  "theme": "modern",
+  "accent": "#8B6F47"
+}

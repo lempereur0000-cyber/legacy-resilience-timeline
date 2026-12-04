@@ -1,0 +1,43 @@
+{
+  "id": "lagos",
+  "label": "Lagos, Nigeria",
+  "era": "Independence era",
+  "year": 1960,
+  "country": "Nigeria",
+  "region": "Africa",
+  "context": "At independence in 1960, Lagos became the capital of independent Nigeria. The coastal city stood on and around Lagos Island in a low-lying landscape of islands, sandbars, and lagoons beside the Bight of Benin. Its port, road and rail links, and central commercial and administrative districts connected it to wider regional and national exchange.",
+  "source": {
+    "title": "Lagos | Nigeria, City, Population, & History",
+    "url": "https://www.britannica.com/place/Lagos-Nigeria"
+  },
+  "occupations": [
+    "market trader",
+    "tailor",
+    "dockside clerk",
+    "teacher"
+  ],
+  "givenNames": [
+    "Akin",
+    "Tunde",
+    "Chukwu",
+    "Musa",
+    "Sade",
+    "Funmi",
+    "Amina",
+    "Ngozi"
+  ],
+  "familyNames": [
+    "Ajayi",
+    "Okafor",
+    "Bello",
+    "Adeyemi"
+  ],
+  "place": "A busy market lane among homes and workshops, where vendors trade produce, cloth, and household goods.",
+  "learningPlace": "A neighborhood primary school with a classroom, slate boards, and shared readers.",
+  "supportPlace": "A shaded community meeting yard where neighbors gather to share news, advice, and practical help.",
+  "hazard": "High tides and heavy rain can leave low-lying paths waterlogged.",
+  "food": "Boiled cassava",
+  "nature": "Lagoon mangroves",
+  "theme": "modern",
+  "accent": "#8C7652"
+}
