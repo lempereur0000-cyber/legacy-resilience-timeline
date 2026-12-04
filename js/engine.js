@@ -169,6 +169,11 @@
     const contributions = LEGACY_KEYS.reduce((n, key) => n + state.legacy[key], 0);
     return Math.round(clamp(contributions * 0.65 + state.recovered * 2 + state.shocksBuffered * 3));
   }
+  function resilienceJourney(state) {
+    const start = Number(state.baseline?.resilience ?? state.stats.resilience);
+    const finish = Number(state.stats.resilience);
+    return { start, finish, change: finish - start, recoverySteps: state.recovered };
+  }
   function endLife(state, reason = 'retired') {
     const dominant = LEGACY_KEYS.slice().sort((a, b) => state.legacy[b] - state.legacy[a])[0];
     const titles = { care: 'The Caregiver', knowledge: 'The Knowledge Keeper', community: 'The Community Builder', nature: 'The Protector', courage: 'The Quiet Reformer' };
@@ -182,6 +187,7 @@
     const title = state.journal.length < 1 ? 'A Story Still Unwritten' : state.legacy[dominant] < 7 ? 'The Survivor' : titles[dominant];
     state.ending = {
       reason, title, score: score(state), dominant,
+      resilienceJourney: resilienceJourney(state),
       explanation: title === 'A Story Still Unwritten' ? 'Your life is more than a report. You can begin again and explore the choices ahead.' : title === 'The Survivor' ? 'You navigated difficult circumstances. Surviving, adapting and accepting help have value, even without a grand public achievement.' : explanations[dominant],
       note: 'This is a fictional game summary, not a judgment of a person’s worth. A short life is not a failed life; hardship is not a personal failure.'
     };
@@ -198,7 +204,7 @@
       ['event', 'outcome', 'ending'].includes(state.phase) && Array.isArray(state.flags) &&
       Array.isArray(state.journal) && Array.isArray(state.pending));
   }
-  const api = { STAT_KEYS, LEGACY_KEYS, TRAITS, RECOVERY, clamp, random, shuffle, pick, yearLabel, interpolate, newLife, activeEvent, enterEvent, choose, recover, next, score, endLife, validSave };
+  const api = { STAT_KEYS, LEGACY_KEYS, TRAITS, RECOVERY, clamp, random, shuffle, pick, yearLabel, interpolate, newLife, activeEvent, enterEvent, choose, recover, next, score, resilienceJourney, endLife, validSave };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.LEGACY_ENGINE = api;
 })(typeof window !== 'undefined' ? window : globalThis);

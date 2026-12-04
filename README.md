@@ -1,6 +1,6 @@
 # Legacy: The Resilience Timeline
 
-A browser-based narrative game about how people prepare for hardship, recover, and help one another. Each playthrough follows one fictional person through a single plausible lifetime in a researched historical setting. **History sets the scene; the character, scenes, choices, and later events are imagined.**
+A browser-based resilience game. Your mission is to help someone recover from hardship and grow their ability to bounce back through support, learning, recovery, and preparation. Community, nature, extreme weather, and food-system resilience deepen that mission. Each playthrough follows one fictional person through one lifetime; **history provides a changing setting, not the goal of the game.**
 
 ## Play
 
@@ -16,11 +16,11 @@ Choose a random life or create a character and choose a setting, name, starting 
 
 ## The resilience mission and mechanics
 
-The mission is to build personal and community resilience while caring for ecosystems, preparing for extreme weather, and protecting safe, nutritious, accessible food. It foregrounds the Sustainable Development Goals (SDGs) 2, 3, 4, 5, 10, 11, 13, and 16; event tags may also identify other relevant goals.
+The core objective is to build a person's capacity to bounce back from challenges. Resilience is the ability to recover and adapt, not to avoid every setback or endure alone. Players can ask for help, rest, learn from difficulties, and care for others. The story also shows how preparation strengthens communities facing extreme weather, how ecosystems recover when people protect them, and how resilient food systems support access to safe, nutritious food. It foregrounds the Sustainable Development Goals (SDGs) 2, 3, 4, 5, 10, 11, 13, and 16; event tags may also identify other relevant goals.
 
 Each run has eight unique chapters and three choices per event. Six required mission events—preparation, personal setback, ecosystem, weather, food, and reflection—are joined by two randomly selected optional events from the larger, context-adapted deck of 18 templates. Earlier choices can set flags, mitigate later shocks, or schedule delayed effects. After a choice, one optional recovery action per chapter lets the character rest, ask for support, learn, or help their community, each with its own trade-offs.
 
-The game tracks resilience, health, relationships, education, safety, resources, and community. Legacy is a reflection of contributions and recovery—not a measure of human worth:
+The game tracks resilience, health, relationships, education, safety, resources, and community. During play, the resilience meter shows how the character's capacity changes from its starting value. The ending report also compares where the character began and ended, alongside deliberate recovery steps. A person's resilience may go down after hardship; that is not a moral failure. Legacy reflects contributions and recovery—not a measure of human worth:
 
 ```text
 score = min(100, round(sum of legacy contributions × 0.65

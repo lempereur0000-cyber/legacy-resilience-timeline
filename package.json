@@ -2,7 +2,7 @@
   "name": "legacy-resilience-timeline",
   "version": "1.0.0",
   "private": true,
-  "description": "A randomized historical narrative game about resilience, community, and recovery.",
+  "description": "A browser-based resilience game about recovery and helping people bounce back.",
   "scripts": {
     "test": "node --test tests/*.test.js",
     "build": "node scripts/build.js",

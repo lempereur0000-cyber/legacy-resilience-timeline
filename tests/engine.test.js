@@ -160,6 +160,10 @@ test('static HTML references existing app assets; no runtime framework required'
   }
   assert.match(html, /lang="en"/);
   assert.ok(!html.includes('react') && !html.includes('godot'));
+  const app = fs.readFileSync(path.join(root, 'js/app.js'), 'utf8');
+  assert.match(app, /YOUR MISSION: HELP SOMEONE BOUNCE BACK/);
+  assert.match(app, /THE RESILIENCE JOURNEY/);
+  assert.match(app, /Resilience journey\\n\\nStarted:/);
 });
 
 test('a supported fragile-health life can reach a health-related ending through ordinary actions', () => {
@@ -190,4 +194,18 @@ test('the actual food-storage delayed benefit arrives in reflection and stays in
   E.choose(state, events, 0);
   assert.ok(state.journal.at(-1).shock.delayed.some(d => d.text.includes('Better storage')));
   assert.ok(!state.pending.some(p => p.text.includes('Better storage')));
+});
+
+test('the ending shows how much resilience changed from the beginning of the life', () => {
+  const state = create(42);
+  const start = state.baseline.resilience;
+  state.stats.resilience = start + 11;
+  state.recovered = 3;
+  E.endLife(state, 'retired');
+  assert.deepEqual(state.ending.resilienceJourney, { start, finish: start + 11, change: 11, recoverySteps: 3 });
+  const harmed = create(43);
+  const harmedStart = harmed.baseline.resilience;
+  harmed.stats.resilience = harmedStart - 8;
+  E.endLife(harmed, 'death');
+  assert.equal(harmed.ending.resilienceJourney.change, -8);
 });
